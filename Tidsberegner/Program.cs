@@ -81,6 +81,7 @@
             Console.WriteLine();
             Console.WriteLine();
             Console.WriteLine("Tiden mellem de to datoer er: {0} dage", (theSecondInput - theFirstInput).Days);
+            // ToDo: Beregn og udskriv tidsperioden angivet i år, måneder og dage, tilføjelse til bare at angive tiden i rå dage.
             Console.Write("Tryk på en tast for at fortsætte. ");
             Console.ReadKey(true);
         }
